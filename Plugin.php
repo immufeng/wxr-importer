@@ -5,7 +5,7 @@
  * 不直连数据库、不需要服务器之间互通，只需要 WordPress 后台「工具 → 导出」得到的一份 XML。
  *
  * @package WxrImporter
- * @author  夏一礼
+ * @author  沐风
  * @version 1.1.0
  * @link    https://typecho.org
  */
